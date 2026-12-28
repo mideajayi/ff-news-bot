@@ -1,8 +1,11 @@
 {
-  "last_run": "2026-12-28T00:15:48.186165+01:00",
+  "last_run": "2026-12-28T03:54:32.055646+01:00",
   "sent": [
+    "JPY|BOJ Summary of Opinions|2026-12-27T18:50:00-05:00:reminder",
     "JPY|BOJ Summary of Opinions|2026-12-27T18:50:00-05:00:warning",
+    "JPY|Prelim Industrial Production m/m|2026-12-27T18:50:00-05:00:reminder",
     "JPY|Prelim Industrial Production m/m|2026-12-27T18:50:00-05:00:warning",
+    "JPY|Retail Sales y/y|2026-12-27T18:50:00-05:00:reminder",
     "JPY|Retail Sales y/y|2026-12-27T18:50:00-05:00:warning"
   ]
 }
