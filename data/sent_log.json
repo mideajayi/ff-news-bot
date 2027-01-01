@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-31T23:31:44.294979+01:00",
+  "last_run": "2027-01-01T04:11:33.310077+01:00",
   "sent": [
     "CHF|KOF Economic Barometer|2026-12-30T03:00:00-05:00:reminder",
     "CHF|KOF Economic Barometer|2026-12-30T03:00:00-05:00:warning",
@@ -25,7 +25,6 @@
     "USD|Natural Gas Storage|2026-12-31T10:30:00-05:00:warning",
     "USD|Unemployment Claims|2026-12-31T08:30:00-05:00:reminder",
     "USD|Unemployment Claims|2026-12-31T08:30:00-05:00:warning",
-    "digest-2026-12-30",
     "digest-2026-12-31"
   ]
 }
